@@ -1,8 +1,8 @@
 from pathlib import Path
 
+
 LINE = (
-    "Let gravity pull springy noodles into hot miso-ginger broth topped "
-    "with a soft egg, scallions, corn, chili oil, and nori, then slurp immediately."
+    "Simmer chicken stock, ginger, and garlic 10 min; ladle over bowl-whisked soy, miso, sesame oil, and mayo for creamy body; add fresh wavy ramen boiled 2 min; top with 6-min egg, scallions, and nori."
 )
 
 
