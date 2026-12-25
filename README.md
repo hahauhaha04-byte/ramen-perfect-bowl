@@ -1,8 +1,8 @@
 # ramen-perfect-bowl
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff69b4)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
-![ramen](https://img.shields.io/badge/ramen-perfect%20bowl-orange)
-![Python](https://img.shields.io/badge/python-3-blue)
+[![make.fun bounty](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
+![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/hahauhaha04-byte/ramen-perfect-bowl/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/hahauhaha04-byte/ramen-perfect-bowl/reward.svg)
 
 One-line recipe for the perfect bowl of ramen.
 
